@@ -1,0 +1,7 @@
+print("3", end="")
+print(" ... ", end="")
+print("2", end="")
+print(" ... ", end="")
+print("1", end="")
+print(" ... ", end="")
+print("Старт!")

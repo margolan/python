@@ -1,0 +1,8 @@
+print('Рейс', end=' ')
+print("KC", "852", sep="-", end="")
+print(" | ", end='')
+print("Костанай", "Астана", sep=" -> ", end="")
+print(" | ", end='')
+print("Место", "12" + "A", sep=" ", end="")
+print(" | ", end='')
+print("Посадка 07:45")
