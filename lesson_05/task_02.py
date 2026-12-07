@@ -8,10 +8,10 @@
 
 length = float(input("Длина комнаты, м: "))
 width = float(input("Ширина комнаты, м: "))
-price_per_m2 = int(input("Цена за м², тг: "))
+price = int(input("Цена за м², тг: "))
 
 area = round(length * width, 2)
-total_cost = round(area * price_per_m2)
+total_cost = round(area * price)
 
 print("Площадь:", area, "м²")
 print("Стоимость ламината:", total_cost, "тг")

@@ -7,13 +7,13 @@
 # • Каждый тип — на своей строке.
 
 # float
-print(type(10 / 2))
+print(type(10 / 2), 10 / 2)
 
 # int
-print(type(10 // 2))
+print(type(10 // 2), 10 // 2)
 
 # str
-print(type("10" + "2"))
+print(type("10" + "2"), "10" + "2")
 
 # float
-print(type(2 ** 0.5))
+print(type(2**0.5), 2**0.5)
