@@ -19,10 +19,10 @@
 # Молоко 480 тг
 
 first_item = input("Первый товар: ")
-first_item_price = input("Его цена: ")
+first_item_price = int(input("Его цена: "))
 
 second_item = input("Второй товар: ")
-second_item_price = input("Его цена: ")
+second_item_price = int(input("Его цена: "))
 
 first_item_len = 16 - len(first_item)
 second_item_len = 16 - len(second_item)
