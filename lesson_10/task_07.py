@@ -16,13 +16,19 @@ time_str = input("Время (ЧЧ:ММ): ").strip()
 
 hours = int(time_str[:2])
 minutes = int(time_str[3:])
+# total_minutes = hours * 60 + minutes
+# noon_minutes = 12 * 60
+diff = (hours * 60 + minutes) - (12 * 60)
 
-total_minutes = hours * 60 + minutes
-noon_minutes = 12 * 60
+# print("W/o modification:", diff, diff % 60)
+# print("Adding minus:", -diff, -diff % 60)
+# print("Adding abs():", abs(diff), abs(diff) % 60)
 
-if total_minutes < noon_minutes:
-    diff = noon_minutes - total_minutes
+# if total_minutes < noon_minutes:
+if diff < 0:
+    # diff = noon_minutes - total_minutes
+    diff = abs(diff)
     print(f"До полудня: {diff // 60} ч {diff % 60} мин")
 else:
-    diff = total_minutes - noon_minutes
+    # diff = total_minutes - noon_minutes
     print(f"После полудня прошло: {diff // 60} ч {diff % 60} мин")
