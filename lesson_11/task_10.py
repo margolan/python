@@ -33,9 +33,9 @@ side_b = float(input("Сторона b: "))
 side_c = float(input("Сторона c: "))
 
 if (
-    (side_a + side_b < side_c)
-    or (side_b + side_c < side_a)
-    or (side_c + side_a < side_b)
+    (side_a + side_b <= side_c)
+    or (side_b + side_c <= side_a)
+    or (side_c + side_a <= side_b)
 ):
     print("Такого треугольника не существует")
 
@@ -47,9 +47,9 @@ else:
         print("Равнобедренный")
 
     elif (
-        (side_a + side_b == side_c**2)
-        or (side_b + side_c == side_a**2)
-        or (side_c + side_a == side_b**2)
+        (side_a**2 + side_b**2 == side_c**2)
+        or (side_b**2 + side_c**2 == side_a**2)
+        or (side_c**2 + side_a**2 == side_b**2)
     ):
         print("Прямоугольный")
 
