@@ -58,6 +58,9 @@ print("=" * len(average))
 print(f"Товаров: {counter}")
 print(f"Самый дорогой: {expensive} тг")
 print(average)
-print(f"Скидка: {discount} тг")
+
+if total > 10000:
+    print(f"Скидка: {discount} тг")
+
 print(f"К оплате: {total} тг")
 print("=" * len(average))

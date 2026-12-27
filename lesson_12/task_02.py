@@ -13,5 +13,5 @@ number = int(input("До какого числа? "))
 i = 1
 
 while (number / 2) >= i:
-    print(i * 2)
+    print(i * 2, " ", end="")
     i += 1
