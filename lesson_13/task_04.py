@@ -15,7 +15,7 @@
 # 221 — составное, делится на 13
 
 number = int(input("Число: "))
-i = 1
+i = 0
 
 while i < number:
     if number % i == 0 and i != 1:
@@ -23,4 +23,7 @@ while i < number:
         break
     i += 1
 else:
-    print(f"{number} — простое")
+    if i == 1 or i == 0:
+        print(f"{i} ни простое, ни составное")
+    else:
+        print(f"{number} — простое")

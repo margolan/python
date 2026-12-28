@@ -1,8 +1,13 @@
-age = 10
-is_vip = False
+counter = 0
 
-while age < 18 and not is_vip:
-    print(age)
-    is_vip = True if input("VIP? ").strip().lower() == 'yes' else False
-    age += 1
-    print(is_vip)
+while True:
+    request = input("Нажмите Enter (0 - выход): ").strip()
+
+    print(type(request), request)
+
+    if request == "0":
+        break
+
+    counter += 1
+
+    print(f"\tНажатий: {counter}")
